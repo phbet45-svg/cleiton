@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  /* Brand palette - Geometric Balance */
+  --color-brand-green-light: #40916c;
+  --color-brand-green: #1B4332;
+  --color-brand-green-dark: #081c15;
+  --color-brand-blue-light: #0096c7;
+  --color-brand-blue: #0077b6;
+  --color-brand-blue-dark: #03045e;
+  --color-brand-gold-light: #f3d060;
+  --color-brand-gold: #D4AF37;
+  --color-brand-gold-dark: #b8962f;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #c5c5c5;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}

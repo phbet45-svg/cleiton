@@ -1,0 +1,6 @@
+{
+  "name": "Cleiton Moura Imóveis",
+  "description": "Corretor especializado em imóveis rurais e urbanos em Pontalina-GO e região de Goiás. CRECI 40926. Encontre fazendas, chácaras e casas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
